@@ -1,5 +1,4 @@
 # Environment variables (API Keys)
-.env
 
 # Virtual Environment
 langchain-env/
@@ -9,3 +8,5 @@ env/
 # Python cache files
 __pycache__/
 *.pyc
+config.bat
+node_modules

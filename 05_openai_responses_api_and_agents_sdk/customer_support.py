@@ -13,11 +13,6 @@ Architecture:
                        -> Refund Agent (with process_refund tool)
                        -> FAQ Agent (with web search)
 """
-import utils.net
-import utils.clients
-import utils.http_session
-import utils.transport
-import utils.session
 from dotenv import load_dotenv
 import warnings
 warnings.filterwarnings("ignore", category=UserWarning)
